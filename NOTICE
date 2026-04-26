@@ -1,0 +1,13 @@
+Marketing-planner
+Copyright contributors to this repository.
+
+This product vendors source code from the upstream project:
+
+  Project: build-with-adk
+  Source:  https://github.com/lavinigam-gcp/build-with-adk
+  Path:    ad-campaign-agent/
+  Commit:  e3f55ff1c348a686cd665211dd43815ca5feffe0
+
+The vendored code is licensed under the Apache License, Version 2.0,
+as declared by the upstream project README. The full license text is
+in LICENSE.
